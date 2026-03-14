@@ -1,7 +1,14 @@
 import React from 'react'
 
 const certs = [
-  
+  {
+    name: "Certificate in Data & Analytics",
+    issuer: "Singapore Polytechnic"
+  },
+  {
+    name: "Certification in AI Ethics & Governance (Associate Level)",
+    issuer: "Singapore Computer Society"
+  }
 ]
 
 export default function Certificates() {

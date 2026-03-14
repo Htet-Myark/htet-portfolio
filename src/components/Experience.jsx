@@ -3,7 +3,7 @@ import React from 'react'
 const experiences = [
   {
     date: 'April 2025 –February 2026',
-    role: 'Junior RPA Developer (Intern)',
+    role: 'RPA Developer (Intern)',
     org: 'PSA Corporation Ltd',
     bullets: [
       'Created and maintained RPA bots using UiPath and Power Automate',

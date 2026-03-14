@@ -3,7 +3,7 @@ import React from 'react'
 export default function Hero() {
   return (
     <section id="hero">
-      <p className="hero-label">Portfolio</p>
+      
       <h1 className="hero-name">
         Hi, I'm <span>Htet Myark</span>.<br />IT Student &amp; Developer.
       </h1>

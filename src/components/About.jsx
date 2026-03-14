@@ -19,7 +19,6 @@ export default function About() {
         </div>
         <ul className="detail-list">
           <li>Singapore Polytechnic, Dip. in IT (Software Development)</li>
-          <li>Graduating April 2026</li>
           <li>Internship at PSA </li>
           <li>Speak Burmese and English</li>
         </ul>

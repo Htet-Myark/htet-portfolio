@@ -5,12 +5,13 @@
   --fg: #18180f;
   --muted: #121815;
   --border: #1d645e;
-  --tag-bg: #36bb34;
-  --tag-fg: #7055dd;
+  --tag-bg: #46d9c8;
+  --tag-fg: #000000;
   --card: #81f485;
   --nav-h: 56px;
   --sans: 'DM Sans', sans-serif;
   --mono: 'DM Mono', monospace;
+  --footer:rgba(130, 238, 254, 0.92);
 }
 
 html { scroll-behavior: smooth; }

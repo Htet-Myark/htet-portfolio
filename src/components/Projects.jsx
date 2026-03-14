@@ -1,10 +1,20 @@
 import React from 'react'
 
 const projects = [
-
-  
-  
-  
+  {
+    title: "Shrtner",
+    org: "Click to view the project",
+    link: "https://files-vkom.onrender.com",
+    desc: "A URL shortening service hosted with Render and NeonDB, built with Node.js, Express, and PostgreSQL.",
+    tags: ["HTML", "CSS", "JavaScript", "Node.js", "Express", "PostgreSQL"]
+  },
+  {
+    title: "Calculator",
+    org: "Click to view the project",
+    link: "https://calculator-tyks.onrender.com/",
+    desc: "A simple calculator app built with React, hosted on Render. It supports basic arithmetic operations and has a clean, responsive design.",
+    tags: ["HTML", "CSS", "JavaScript", "React"]
+  }
 ]
 
 export default function Projects() {
@@ -16,7 +26,9 @@ export default function Projects() {
           <div className="project-card" key={i}>
             <div className="project-top">
               <div className="project-title">{p.title}</div>
-              <span className="project-org">{p.org}</span>
+              <a href={p.link} className="project-org" target="_blank" rel="noopener noreferrer">
+                {p.org}
+              </a>
             </div>
             <p className="project-desc">{p.desc}</p>
             <div className="tags">
