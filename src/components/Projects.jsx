@@ -15,6 +15,14 @@ const projects = [
     desc: "A simple calculator app built with React, hosted on Render. It supports basic arithmetic operations and has a clean, responsive design.",
     tags: ["HTML", "CSS", "JavaScript", "React"]
   }
+  ,{
+    title: "FOP2 Assignment - University Information Project",
+    org: "Click to view the project",
+    link: "https://files-vkom.onrender.com/FOP2",
+    desc: "A university information project built as part of the Fundamentals of Programming 2 course.",
+    tags: ["HTML", "CSS", "JavaScript", "Bootstrap", "Node.js", "Express","Rest API"]
+   
+  }
 ]
 
 export default function Projects() {
